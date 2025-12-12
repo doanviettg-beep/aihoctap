@@ -47,7 +47,7 @@ try:
         api_key = st.secrets["GOOGLE_API_KEY"]
     else:
         # THAY MÃ API CỦA BẠN VÀO ĐÂY ĐỂ CHẠY TRÊN MÁY TÍNH
-        api_key = "AIzaSyCZpy3Vc43hndyzoSoPFb24P4h9UK3e0EE" 
+        api_key = ""DÁN_MÃ_API_GOOGLE_CỦA_BẠN_VÀO_ĐÂY"" 
     
     genai.configure(api_key=api_key)
     model = genai.GenerativeModel('gemini-1.5-flash')
@@ -232,4 +232,5 @@ with tab3:
                 cv.close()
                 
                 with open(docx_path, "rb") as f:
+
                     st.download_button("📥 Tải File Word", f, "Converted.docx")
